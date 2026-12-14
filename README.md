@@ -36,8 +36,6 @@ The overlay’s controls are labeled “Khtar tswira” (choose a photo) and “
 │   ├── image.png           # README banner image
 │   ├── icon.png            # Additional bundled icon asset
 │   └── splash-icon.png     # Additional bundled splash artwork
-├── AGENTS.md               # Repository-specific development instructions
-├── CLAUDE.md               # Points to AGENTS.md
 └── LICENSE                 # MIT License
 ```
 
